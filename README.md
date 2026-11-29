@@ -153,4 +153,5 @@ lsblk -f
 ## Future ideas
 
 - Add automatic backups
-- Set up access not only from my network but from everywhere 
+- Set up access not only from my network but from everywhere
+- Add storage to NAS. Larger harddrives (plural). Because I don't want to depend on any external service that costs money and maybe shutsdown.
