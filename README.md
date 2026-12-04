@@ -1,8 +1,13 @@
+
 # Raspberry Pi NAS
 
 I built my own NAS using a Raspberry Pi and a USB drive.
 
 The idea was to have my own local storage that I can access from my other computers without using cloud services.
+
+## Preview
+
+![Raspberry Pi NAS](images/nasimage.JPG)
 
 ## Hardware
 
